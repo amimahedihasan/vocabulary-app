@@ -187,3 +187,14 @@ document.getElementById("btn-search").addEventListener("click", () => {
   if(!searchValue) return;
 
   manageSpinner(true);
+
+  fetch("https://openapi.programming-hero.com/api/words/all")
+    .then((res) => res.json())
+    .then((data) => {
+      const allWords = data.data;
+      const filterWords = allWords.filter((word) =>
+        word.word.toLowerCase().includes(searchValue)
+      );
+      displayLevelWord(filterWords);
+    });
+});
