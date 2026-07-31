@@ -79,3 +79,31 @@ const loadWordDetail = async (id) => {
   const details = await res.json();
   displayWordDetails(details.data);
 };
+
+const displayWordDetails = (word) => {
+  // show word details inside modal
+  const detailsBox = document.getElementById("details-container");
+
+  detailsBox.innerHTML = `
+    <div class="space-y-3">
+        <h2 class="text-2xl font-bold text-sky-600">
+            ${word.word} 
+            <span class="text-sm font-normal text-gray-500 block md:inline">
+                (<i class="fa-solid fa-microphone-lines"></i> : ${word.pronunciation})
+            </span>
+        </h2>
+        <div class="divider"></div>
+        <div>
+            <h2 class="font-bold text-lg">Meaning</h2>
+            <p class="text-gray-700">${word.meaning}</p>
+        </div>
+        <div>
+            <h2 class="font-bold text-lg">Example</h2>
+            <p class="italic text-gray-600 bg-gray-50 p-2 rounded">"${word.sentence}"</p>
+        </div>
+        <div>
+            <h2 class="font-bold text-lg mb-2">Synonyms</h2>
+            <div class="flex flex-wrap gap-2">${createElements(word.synonyms)}</div>
+        </div>
+    </div>
+    
