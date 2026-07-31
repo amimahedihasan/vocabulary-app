@@ -106,4 +106,84 @@ const displayWordDetails = (word) => {
             <div class="flex flex-wrap gap-2">${createElements(word.synonyms)}</div>
         </div>
     </div>
-    
+    `;
+
+  // open modal
+  document.getElementById("word_modal").showModal();
+};
+
+const displayLevelWord = (words) => {
+  const wordContainer = document.getElementById("word-container");
+
+  // clear previous words
+  wordContainer.innerHTML = "";
+
+  // if no word found
+  if (words.length === 0) {
+    wordContainer.innerHTML = `
+    <div class="text-center col-span-full rounded-xl py-20 space-y-6 font-bangla">
+        <img class="mx-auto w-24 opacity-50" src="./assets/alert-error.png" alt="No data"/>
+        <p class="text-xl font-medium text-gray-400">
+          এই Lesson এ এখনো কোন Vocabulary যুক্ত করা হয়নি।
+        </p>
+        <h2 class="font-bold text-3xl">নেক্সট Lesson এ যান</h2>
+    </div>
+    `;
+    manageSpinner(false);
+    return;
+  }
+
+  // loop through all words and create card for each word
+  words.forEach((word) => {
+    const card = document.createElement("div");
+    card.classList = "bg-white rounded-2xl shadow-sm hover:shadow-md transition-shadow text-center py-10 px-5 space-y-4 border border-gray-100";
+
+    card.innerHTML = `
+        <h2 class="font-bold text-2xl text-gray-800">${word.word || "শব্দ পাওয়া যায়নি"}</h2>
+        <p class="text-sm text-gray-500 uppercase tracking-wide">Meaning / Pronunciation</p>
+        <div class="text-xl font-medium font-bangla text-sky-600">
+            "${word.meaning || "অর্থ পাওয়া যায়নি"} / ${word.pronunciation || "উচ্চারণ পাওয়া যায়নি"}"
+        </div> 
+        <div class="flex justify-center gap-4 mt-6">
+          <button onclick="loadWordDetail(${word.id})" class="btn btn-circle btn-ghost bg-sky-50 text-sky-600 hover:bg-sky-100">
+            <i class="fa-solid fa-circle-info text-xl"></i>
+          </button>
+          <button onclick="pronounceWord('${word.word}')" class="btn btn-circle btn-ghost bg-sky-50 text-sky-600 hover:bg-sky-100">
+            <i class="fa-solid fa-volume-high text-xl"></i>
+          </button>
+        </div>
+    `;
+    wordContainer.append(card);
+  });
+
+  // stop spinner after loading
+  manageSpinner(false);
+};
+
+const displayLesson = (lessons) => {
+  const levelContainer = document.getElementById("level-container");
+  levelContainer.innerHTML = "";
+
+  for (let lesson of lessons) {
+    const btnDiv = document.createElement("div");
+    btnDiv.innerHTML = `
+        <button id="lesson-btn-${lesson.level_no}" onclick="loadLevelWord(${lesson.level_no})" class="btn btn-outline btn-primary lesson-btn min-w-[140px]">
+            <i class="fa-solid fa-book-open"></i> Lesson - ${lesson.level_no}
+        </button>
+    `;
+    levelContainer.append(btnDiv);
+  }
+};
+
+// load lessons when page loads
+loadLessons();
+
+// Search functionality
+document.getElementById("btn-search").addEventListener("click", () => {
+  removeActive();
+  const input = document.getElementById("input-search");
+  const searchValue = input.value.trim().toLowerCase();
+
+  if(!searchValue) return;
+
+  manageSpinner(true);
