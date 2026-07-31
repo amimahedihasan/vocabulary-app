@@ -1,119 +1,81 @@
-````md
 # 📚 English Janala <img src="./assets/logo.png" width="38" alt="English Janala Logo"/>
 
 <div align="center">
 
-# 🚀 English Janala
+### 🚀 Interactive English Vocabulary Learning Platform
 
-### Interactive English Vocabulary Learning Platform
-
-Learn English vocabulary with pronunciation, meanings, examples, and interactive lessons through a modern and engaging interface.
+Learn English vocabulary with pronunciation, meanings, examples, and interactive lessons.
 
 **Developed as a Group Project for the Web Design & Development Course**
 
 **Mymensingh Polytechnic Institute**
 
-<br>
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-v5-5A0EF8?style=for-the-badge)
-
 </div>
 
 ---
 
-# 🌐 Live Demo
+## 🌐 Live Demo
 
-🔗 **Website**
-
+🔗 **Website:**  
 https://amimahedihasan.github.io/vocabulary-app/
 
----
+## 💻 GitHub Repository
 
-# 💻 GitHub Repository
-
-🔗 https://github.com/amimahedihasan/vocabulary-app.git
+🔗 https://github.com/amimahedihasan/vocabulary-app
 
 ---
 
 # 📖 Project Overview
 
-**English Janala** is an interactive English vocabulary learning web application designed to help students improve their English vocabulary through a clean, modern, and user-friendly learning experience.
+**English Janala** is an interactive English vocabulary learning web application designed to help students improve their vocabulary in a simple, engaging, and modern way.
 
-Users can browse vocabulary by lesson, search words instantly, listen to accurate pronunciation using the **Web Speech API**, and explore detailed meanings, synonyms, and example sentences inside an elegant modal interface.
+The platform allows learners to browse vocabulary by lesson, search words instantly, hear native-like pronunciation using the Web Speech API, and explore detailed meanings, synonyms, and example sentences.
 
-This project was developed as part of the **Web Design & Development** course at **Mymensingh Polytechnic Institute**.
+The project was developed as part of the **Web Design & Development** course at **Mymensingh Polytechnic Institute**.
 
 ---
 
 # ✨ Key Features
 
-## 📚 Lesson-Based Vocabulary
+### 📚 Lesson Based Vocabulary
+- Load vocabulary dynamically by lesson.
+- Organized learning experience.
 
-- Dynamic lesson loading
-- Organized learning experience
-- API-driven content
+### 🔍 Instant Word Search
+- Search any vocabulary instantly.
+- Fast and responsive searching.
 
----
+### 🔊 English Pronunciation
+- Listen to the correct pronunciation.
+- Powered by the Web Speech API.
 
-## 🔍 Instant Word Search
-
-- Search vocabulary instantly
-- Fast and responsive filtering
-- User-friendly searching experience
-
----
-
-## 🔊 English Pronunciation
-
-- Native-like pronunciation
-- Powered by the Web Speech API
-- One-click audio playback
-
----
-
-## 📖 Detailed Word Information
-
-Every vocabulary contains:
+### 📖 Detailed Word Information
+Each vocabulary includes:
 
 - Meaning
 - Pronunciation
 - Example Sentence
 - Synonyms
 
-Presented inside a beautiful responsive modal.
+Displayed inside a beautiful modal interface.
 
----
+### ⚡ Dynamic API Integration
+- All vocabulary and lessons are fetched from API.
+- No static data.
 
-## ⚡ Dynamic API Integration
-
-- Fetches lessons dynamically
-- Loads vocabulary in real time
-- No static dataset
-
----
-
-## 📱 Fully Responsive Design
-
+### 📱 Fully Responsive Design
 Optimized for:
 
-- 💻 Desktop
-- 📱 Mobile
-- 📟 Tablet
+- Desktop
+- Tablet
+- Mobile
 
----
-
-## 🎨 Modern UI
-
-Built with:
+### 🎨 Modern User Interface
+Built using:
 
 - Tailwind CSS
 - DaisyUI
-- Font Awesome
-- Responsive Layout
-- Interactive Components
+- Font Awesome Icons
 
 ---
 
@@ -144,8 +106,8 @@ Built with:
 
 # 📂 Project Structure
 
-```text
-vocabulary-app
+```
+english-janala-vocabulary-app
 │
 ├── assets/
 ├── styles/
@@ -159,25 +121,23 @@ vocabulary-app
 
 # 🚀 Getting Started
 
-## Clone Repository
+## Clone the Repository
 
 ```bash
-git clone https://github.com/amimahedihasan/vocabulary-app.git
+git clone https://github.com/amimahedihasan/english-janala-vocabulary-app.git
 ```
 
-## Navigate into Project
+## Navigate to the Project
 
 ```bash
-cd vocabulary-app
+cd english-janala-vocabulary-app
 ```
 
-## Run the Project
+## Open the Project
 
 Simply open **index.html** in your browser.
 
-or
-
-Use **Live Server** in **VS Code**.
+Or use **Live Server** in VS Code.
 
 ---
 
@@ -188,11 +148,11 @@ Use **Live Server** in **VS Code**.
 - ✅ Dynamic Lesson Loading
 - ✅ Dynamic Vocabulary Loading
 - ✅ Word Details Modal
-- ✅ Instant Search
+- ✅ Search Functionality
 - ✅ Speech Synthesis
 - ✅ Loading Spinner
 - ✅ Responsive Design
-- ⏳ Favorite Words
+- ⏳ Favorite Word Collection
 - ⏳ Dark Mode
 - ⏳ User Progress Tracking
 
@@ -202,7 +162,7 @@ Use **Live Server** in **VS Code**.
 
 > Add your screenshots here.
 
-```text
+```
 /assets/screenshots/homepage.png
 /assets/screenshots/details-modal.png
 /assets/screenshots/mobile-view.png
@@ -212,26 +172,27 @@ Use **Live Server** in **VS Code**.
 
 # 👨‍💻 Project Team
 
-Developed collaboratively by five students for the **Web Design & Development** course.
+This project was collaboratively developed by five students as a group project for the **Web Design & Development** course.
 
 | Name | Role |
 |------|------|
 | **Md. Mahedi Hasan** | Frontend Developer |
 | **Md. Sabbir Mia** | Frontend Developer |
 | **Pranto Chakraborty** | UI Designer & Developer |
-| **Md. Tahmiduzzaman** | Frontend Developer |
-| **Md. Sajjat Mia** | Frontend Developer |
+| **Md. Tahmiduz Zaman** | Frontend Developer |
+| **Md. Sadjat** | Frontend Developer |
 
 ---
 
 # 🏫 Academic Information
 
-| Information | Details |
-|-------------|---------|
-| **Institute** | Mymensingh Polytechnic Institute |
-| **Department** | Computer Science & Technology (CST) |
-| **Course** | Web Design & Development |
-| **Project Type** | Group Project |
+**Institute:** Mymensingh Polytechnic Institute
+
+**Department:** Computer Science & Technology (CST)
+
+**Course:** Web Design & Development
+
+**Project Type:** Group Project
 
 ---
 
@@ -239,34 +200,27 @@ Developed collaboratively by five students for the **Web Design & Development** 
 
 Special thanks to:
 
-- ❤️ Programming Hero
-- 🌐 Open API Provider
-- 👨‍🏫 Our Respected Course Instructor
-- 🏫 Mymensingh Polytechnic Institute
+- Programming Hero
+- Open API Provider
+- Our respected course instructor
+- Mymensingh Polytechnic Institute
 
 ---
 
 # 📄 License
 
-This project has been developed **for educational purposes**.
+This project is developed for educational purposes.
 
-Feel free to explore the source code, learn from it, and build your own improved version.
+Feel free to learn from the source code and improve your own skills.
 
 ---
 
 <div align="center">
 
-# ⭐ Star This Repository
+## ⭐ If you like this project, don't forget to give it a Star!
 
-If you found this project helpful, please consider giving it a **⭐ Star** on GitHub.
-
-It motivates us to build more amazing projects.
-
-<br>
-
-**Made with ❤️ by the English Janala Team**
+Made with ❤️ by the **English Janala Team**
 
 **Mymensingh Polytechnic Institute**
 
 </div>
-````
