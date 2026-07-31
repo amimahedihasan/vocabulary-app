@@ -47,3 +47,35 @@ const removeActive = () => {
       btn.classList.add("btn-outline");
   });
 };
+
+const loadLevelWord = (id) => {
+  // start loading spinner
+  manageSpinner(true);
+
+  // create API url using id
+  const url = `https://openapi.programming-hero.com/api/level/${id}`;
+
+  // fetch words for selected lesson
+  fetch(url)
+    .then((res) => res.json())
+    .then((data) => {
+      removeActive(); // remove all active class
+
+      // highlight clicked button
+      const clickBtn = document.getElementById(`lesson-btn-${id}`);
+      if(clickBtn){
+        clickBtn.classList.remove("btn-outline");
+        clickBtn.classList.add("btn-primary");
+      }
+
+      displayLevelWord(data.data);
+    });
+};
+
+const loadWordDetail = async (id) => {
+  // fetch single word details
+  const url = `https://openapi.programming-hero.com/api/word/${id}`;
+  const res = await fetch(url);
+  const details = await res.json();
+  displayWordDetails(details.data);
+};
